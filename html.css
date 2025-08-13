@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+height: 100vh;
+padding: 0px; margin: 0px;
+}
+
+table{
+    display: block; margin: auto;
+}
+
+table, td, th{
+    padding: 16px;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th{
+    background-color: brown;
+}
+tr:nth-child(4n){
+    background-color: rgb(157, 157, 231);
+}
+tr:hover{
+    background-color: blueviolet;
+}
+tr{
+    color: rgb(32, 32, 31);
+}
+
+    </style>
+</head>
+
+<body>
+   <table>
+<caption>
+    Aulas Semanais
+</caption>
+<thead>
+    <tr>
+        <th><br>segunda-feira</th>
+        <th><br>terça-feira</th>
+        <th><br>quarta-feira</th>
+        <th><br>quinta-feira</th>
+        <th><br>sexta-feira</th>
+</tr>
+   
+<tr>
+    <td>Biologia</td>
+    <td>Física</td>
+    <td>Redação</td>
+    <td>Química</td>
+    <td>Geografia</td>
+</tr>
+
+<tr>
+    <td>Filosofia
+    </td> <td>Literatura</td>
+<td>Física</td>
+<td>Matemática</td>
+<td>História</td>
+</tr>
+
+<tr>
+    <td>Intervalo</td>
+    <td>Intervalo</td>
+    <td>Intervalo</td>
+    <td>Intervalo</td>
+    <td>Intervalo</td>
+</tr>
+
+<tr>
+    <td>Gramática</td>
+<td>Matemática</td>
+<td>Biologia</td>
+<td>Matemática</td>
+<td>Geografia</td>
+</tr>
+
+<tr>
+    </td>
+</tr>
+</thead>
+
+
+   </table> 
+
+</body>
+</html>
