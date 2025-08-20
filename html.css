@@ -20,7 +20,7 @@ table, td, th{
     border-collapse: collapse;
 }
 th{
-    background-color: brown;
+    background-color: rgb(233, 42, 233);
 }
 tr:nth-child(4n){
     background-color: rgb(157, 157, 231);
@@ -32,21 +32,28 @@ tr{
     color: rgb(32, 32, 31);
 }
 
+tr:nth-child(odd){
+    background-color: aquamarine;
+}
+
+
     </style>
 </head>
 
 <body>
-   <table>
+<table>
 <caption>
-    Aulas Semanais
+    AULAS SEMANAIS
 </caption>
 <thead>
+
+
     <tr>
-        <th><br>segunda-feira</th>
-        <th><br>terça-feira</th>
-        <th><br>quarta-feira</th>
-        <th><br>quinta-feira</th>
-        <th><br>sexta-feira</th>
+        <th><br>Segunda-feira</th>
+        <th><br>Terça-feira</th>
+        <th><br>Quarta-feira</th>
+        <th><br>Quinta-feira</th>
+        <th><br>Sexta-feira</th>
 </tr>
    
 <tr>
@@ -80,6 +87,18 @@ tr{
 <td>Matemática</td>
 <td>Geografia</td>
 </tr>
+
+<tr>
+    <td>Física</td>
+    <td>Química</td>
+    <td>Geografia</td>
+    <td>Literatura</td>
+    <td>Matemática</td>
+</tr>
+
+
+
+
 
 <tr>
     </td>
